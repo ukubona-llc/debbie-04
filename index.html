@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Conceptual Framework: Ideal Genomic Data Sharing Process</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&family=Lora:wght@400;600;700&display=swap');
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    background: #edeae3;
+    font-family: 'Source Sans 3', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px 60px;
+  }
+  .page {
+    background: #fff;
+    width: 1000px;
+    padding: 44px 48px 50px;
+    box-shadow: 0 6px 48px rgba(0,0,0,0.13);
+  }
+  .fig-title {
+    font-family: 'Lora', serif;
+    font-size: 14px;
+    color: #222;
+    margin-bottom: 24px;
+  }
+  svg { display:block; width:100%; overflow:visible; }
+  .legend {
+    margin-top: 20px;
+    border-top: 1px solid #ccc;
+    padding-top: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 24px;
+    align-items: center;
+  }
+  .li { display:flex; align-items:center; gap:7px; font-size:10px; color:#333; font-family:'Source Sans 3',sans-serif; }
+</style>
+</head>
+<body>
+<div class="page">
+  <p class="fig-title"><strong>Figure 1:</strong> Conceptual Framework: Ideal Genomic Data Sharing Process <em>(Revised)</em></p>
+
+  <!--
+    DAG RULES APPLIED:
+    1. Every arrow points in ONE direction only — strictly top to bottom or left to right
+    2. No double-headed arrows anywhere
+    3. No feedback loops (cycles violate DAG)
+    4. Flow: Theories → [Individual Factors] → Attitudes → [Awareness + Relational Factors + Practices]
+             → [Training + Stakeholders + Outcome] → Community Engagement → Power Dynamics
+             → Guidelines → Levels
+    5. Theory dashed arrows are "informs" relationships, also one-way downward only
+  -->
+
+  <svg viewBox="0 0 920 960" xmlns="http://www.w3.org/2000/svg" font-family="'Source Sans 3',sans-serif">
+    <defs>
+      <marker id="a-blk" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#2c2c2c"/></marker>
+      <marker id="a-blu" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#1a3a5c"/></marker>
+      <marker id="a-grn" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#1a6640"/></marker>
+      <marker id="a-brn" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#5c4a1a"/></marker>
+      <marker id="a-org" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#b5451b"/></marker>
+    </defs>
+
+    <!-- ══════════════════════════════════════════════
+         BACKGROUND + ZONE WASHES
+         ══════════════════════════════════════════════ -->
+    <rect x="2" y="2" width="916" height="952" rx="6" fill="#f7f9fc" stroke="#d4dce8" stroke-width="1.5"/>
+
+    <!-- GST zone: left column -->
+    <rect x="10" y="178" width="178" height="510" rx="4" fill="#deeaf5" stroke="#1a3a5c" stroke-width="1" stroke-dasharray="5,3" opacity="0.5"/>
+    <text x="99" y="171" text-anchor="middle" font-size="8" fill="#1a3a5c" font-style="italic">GST zone</text>
+
+    <!-- Principlism zone: centre column -->
+    <rect x="200" y="178" width="332" height="510" rx="4" fill="#e6f2ea" stroke="#1a6640" stroke-width="1" stroke-dasharray="5,3" opacity="0.4"/>
+    <text x="366" y="171" text-anchor="middle" font-size="8" fill="#1a6640" font-style="italic">Principlism zone</text>
+
+    <!-- Distributive Justice zone: right column -->
+    <rect x="544" y="178" width="372" height="510" rx="4" fill="#fdf3e3" stroke="#5c4a1a" stroke-width="1" stroke-dasharray="5,3" opacity="0.5"/>
+    <text x="730" y="171" text-anchor="middle" font-size="8" fill="#5c4a1a" font-style="italic">Distributive Justice zone</text>
+
+
+    <!-- ══════════════════════════════════════════════
+         ROW 1 — THREE THEORY PILLARS  y=18
+         ══════════════════════════════════════════════ -->
+
+    <!-- GST -->
+    <rect x="10" y="18" width="270" height="68" rx="3" fill="#1a3a5c" stroke="#1a3a5c" stroke-width="2"/>
+    <text x="145" y="37" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff" letter-spacing="0.4">GENERAL SYSTEMS THEORY</text>
+    <text x="145" y="52" text-anchor="middle" font-size="9" fill="#aac4d8">Structural flow · Multi-level architecture</text>
+    <text x="145" y="65" text-anchor="middle" font-size="9" fill="#aac4d8">Feedback loops (system-level concept)</text>
+    <text x="145" y="79" text-anchor="middle" font-size="7.5" fill="#7fafc8" font-style="italic">informs → Awareness · Training · Attitudes · Stakeholders · Practices</text>
+
+    <!-- Principlism -->
+    <rect x="310" y="18" width="270" height="68" rx="3" fill="#1a6640" stroke="#1a6640" stroke-width="2"/>
+    <text x="445" y="37" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff" letter-spacing="0.4">PRINCIPLISM</text>
+    <text x="445" y="52" text-anchor="middle" font-size="9" fill="#a8d8b8">Autonomy · Beneficence</text>
+    <text x="445" y="65" text-anchor="middle" font-size="9" fill="#a8d8b8">Non-maleficence · Justice</text>
+    <text x="445" y="79" text-anchor="middle" font-size="7.5" fill="#7fc49a" font-style="italic">informs → Attitudes · Relational Factors · Community Engagement</text>
+
+    <!-- Distributive Justice -->
+    <rect x="610" y="18" width="300" height="68" rx="3" fill="#5c4a1a" stroke="#5c4a1a" stroke-width="2"/>
+    <text x="760" y="37" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff" letter-spacing="0.4">DISTRIBUTIVE JUSTICE</text>
+    <text x="760" y="52" text-anchor="middle" font-size="9" fill="#d4b896">Power &amp; equity lens · LMIC vs HIC</text>
+    <text x="760" y="65" text-anchor="middle" font-size="9" fill="#d4b896">Data ownership · Commercialisation</text>
+    <text x="760" y="79" text-anchor="middle" font-size="7.5" fill="#b8966a" font-style="italic">informs → Power Dynamics · Outcome (Equity, Justice)</text>
+
+
+    <!-- ══════════════════════════════════════════════
+         THEORY → NODE "INFORMS" ARROWS (dashed, one-way down)
+         Each theory stays within its column — no crossing
+         ══════════════════════════════════════════════ -->
+
+    <!-- GST → Awareness (left lane, straight down) -->
+    <line x1="99" y1="86" x2="99" y2="194" stroke="#1a3a5c" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#a-blu)"/>
+
+    <!-- Principlism → Attitudes (centre lane, straight down) -->
+    <line x1="445" y1="86" x2="445" y2="222" stroke="#1a6640" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#a-grn)"/>
+
+    <!-- Principlism → Relational Factors (centre lane, offset left slightly) -->
+    <line x1="415" y1="86" x2="366" y2="312" stroke="#1a6640" stroke-width="1.6" stroke-dasharray="6,3" marker-end="url(#a-grn)" opacity="0.7"/>
+
+    <!-- Principlism → Community Engagement (centre lane, further down) -->
+    <line x1="470" y1="86" x2="470" y2="604" stroke="#1a6640" stroke-width="1.6" stroke-dasharray="6,3" marker-end="url(#a-grn)" opacity="0.55"/>
+
+    <!-- DJ → Outcome (right lane, straight down) -->
+    <line x1="818" y1="86" x2="818" y2="374" stroke="#5c4a1a" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#a-brn)"/>
+
+    <!-- DJ → Power Dynamics (right lane, inset) -->
+    <line x1="796" y1="86" x2="796" y2="620" stroke="#5c4a1a" stroke-width="1.6" stroke-dasharray="6,3" marker-end="url(#a-brn)" opacity="0.65"/>
+
+
+    <!-- ══════════════════════════════════════════════
+         ROW 2 — INDIVIDUAL FACTORS (left) + ATTITUDES (centre)  y=194
+         ══════════════════════════════════════════════ -->
+
+    <!-- Individual Factors (NEW) -->
+    <rect x="10" y="194" width="178" height="76" rx="3" fill="#fff8f5" stroke="#b5451b" stroke-width="2"/>
+    <text x="99" y="213" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b5451b">Individual Factors</text>
+    <rect x="144" y="197" width="30" height="12" rx="2" fill="#b5451b"/>
+    <text x="159" y="207" text-anchor="middle" font-size="7" font-weight="700" fill="#fff">NEW</text>
+    <text x="99" y="229" text-anchor="middle" font-size="9" fill="#555">Gender · Age · Values</text>
+    <text x="99" y="242" text-anchor="middle" font-size="9" fill="#555">Family (genetic/molecular)</text>
+    <text x="99" y="258" text-anchor="middle" font-size="7.5" fill="#888" font-style="italic">(GST: individual level)</text>
+    <text x="99" y="265" text-anchor="middle" font-size="7.5" fill="#b5451b" font-style="italic">→ shapes Attitudes</text>
+
+    <!-- Attitudes -->
+    <rect x="300" y="222" width="290" height="46" rx="3" fill="#fff" stroke="#2c2c2c" stroke-width="2.2"/>
+    <text x="445" y="250" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">Attitudes</text>
+
+    <!-- Individual Factors → Attitudes (one-way →) -->
+    <line x1="188" y1="232" x2="298" y2="245" stroke="#b5451b" stroke-width="2.5" marker-end="url(#a-org)"/>
+
+
+    <!-- ══════════════════════════════════════════════
+         ROW 3 — AWARENESS (left) + RELATIONAL FACTORS (centre) + PRACTICES (right)  y=312
+         ══════════════════════════════════════════════ -->
+
+    <!-- Awareness -->
+    <rect x="10" y="312" width="178" height="62" rx="3" fill="#fff" stroke="#2c2c2c" stroke-width="1.8"/>
+    <text x="99" y="332" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1a1a">Awareness</text>
+    <text x="99" y="347" text-anchor="middle" font-size="9" fill="#555">of guidelines, policies</text>
+    <text x="99" y="360" text-anchor="middle" font-size="9" fill="#555">&amp; platforms</text>
+    <text x="99" y="370" text-anchor="middle" font-size="7.5" fill="#1a3a5c" font-style="italic">(GST)</text>
+
+    <!-- Relational Factors (NEW) -->
+    <rect x="200" y="312" width="332" height="74" rx="3" fill="#fff8f5" stroke="#b5451b" stroke-width="2"/>
+    <text x="366" y="332" text-anchor="middle" font-size="11" font-weight="700" fill="#b5451b">Relational Factors</text>
+    <rect x="492" y="315" width="30" height="12" rx="2" fill="#b5451b"/>
+    <text x="507" y="325" text-anchor="middle" font-size="7" font-weight="700" fill="#fff">NEW</text>
+    <text x="366" y="349" text-anchor="middle" font-size="9.5" fill="#444">Trust · Collaboration · Communication</text>
+    <text x="366" y="364" text-anchor="middle" font-size="9" fill="#777" font-style="italic">Henrietta Lacks: community &amp; family impact</text>
+    <text x="366" y="378" text-anchor="middle" font-size="7.5" fill="#888" font-style="italic">(Principlism: ethical filter for stakeholder action)</text>
+
+    <!-- Practices -->
+    <rect x="544" y="312" width="178" height="62" rx="3" fill="#fff" stroke="#2c2c2c" stroke-width="1.8"/>
+    <text x="633" y="332" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1a1a">Practices</text>
+    <text x="633" y="347" text-anchor="middle" font-size="9" fill="#555">Platforms · Policies</text>
+    <text x="633" y="360" text-anchor="middle" font-size="9" fill="#555">Guidelines</text>
+    <text x="633" y="370" text-anchor="middle" font-size="7.5" fill="#1a3a5c" font-style="italic">(GST)</text>
+
+    <!-- Attitudes → Awareness (one-way ↓) -->
+    <line x1="320" y1="268" x2="160" y2="310" stroke="#2c2c2c" stroke-width="2.5" marker-end="url(#a-blk)"/>
+    <!-- Attitudes → Relational Factors (one-way ↓) -->
+    <line x1="410" y1="268" x2="366" y2="310" stroke="#2c2c2c" stroke-width="2.5" marker-end="url(#a-blk)"/>
+    <!-- Attitudes → Practices (one-way ↓) -->
+    <line x1="570" y1="268" x2="633" y2="310" stroke="#2c2c2c" stroke-width="2.5" marker-end="url(#a-blk)"/>
+
+
+    <!-- ══════════════════════════════════════════════
+         ROW 4 — TRAINING (left) + STAKEHOLDERS (centre) + OUTCOME (right)  y=424
+         ══════════════════════════════════════════════ -->
+
+    <!-- Training & Capacity Building -->
+    <rect x="10" y="424" width="178" height="110" rx="3" fill="#fff" stroke="#2c2c2c" stroke-width="1.8"/>
+    <text x="99" y="444" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1a1a1a">Training &amp;</text>
+    <text x="99" y="458" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1a1a1a">Capacity Building</text>
+    <text x="99" y="474" text-anchor="middle" font-size="9" fill="#555">Researcher negotiation</text>
+    <text x="99" y="487" text-anchor="middle" font-size="9" fill="#555">REC genomic literacy</text>
+    <text x="99" y="500" text-anchor="middle" font-size="9" fill="#555">Regulator oversight</text>
+    <text x="99" y="516" text-anchor="middle" font-size="7.5" fill="#1a6640" font-style="italic">(Principlism)</text>
+    <text x="99" y="528" text-anchor="middle" font-size="7.5" fill="#1a3a5c" font-style="italic">(GST)</text>
+
+    <!-- Stakeholders -->
+    <rect x="200" y="424" width="332" height="128" rx="3" fill="#fff" stroke="#1a3a5c" stroke-width="2.5"/>
+    <text x="366" y="445" text-anchor="middle" font-size="13" font-weight="700" fill="#1a3a5c">Stakeholders</text>
+    <text x="218" y="464" font-size="9.5" fill="#333">• Regulators</text>
+    <text x="218" y="480" font-size="9.5" fill="#333">• National REC</text>
+    <text x="218" y="496" font-size="9.5" fill="#333">• Collaborators</text>
+    <text x="218" y="512" font-size="9.5" fill="#333">• Funders</text>
+    <text x="366" y="464" font-size="9.5" fill="#333">• Journal publishers</text>
+    <text x="366" y="480" font-size="9.5" fill="#333">• CABs members</text>
+    <text x="366" y="496" font-size="9.5" fill="#333">• Research groups</text>
+    <text x="366" y="512" font-size="9.5" fill="#333">• Research participants</text>
+    <text x="366" y="542" text-anchor="middle" font-size="8" fill="#888" font-style="italic">All stakeholders operate across Individual → International levels</text>
+
+    <!-- Outcome -->
+    <rect x="544" y="424" width="372" height="152" rx="3" fill="#f0f5fa" stroke="#1a3a5c" stroke-width="2.5"/>
+    <text x="730" y="446" text-anchor="middle" font-size="13" font-weight="700" fill="#1a3a5c">Outcome</text>
+    <text x="562" y="466" font-size="9.5" fill="#1a3a5c">• Streamlined Genomic Data Sharing</text>
+    <text x="562" y="483" font-size="9.5" fill="#1a3a5c">• Justice</text>
+    <text x="562" y="500" font-size="9.5" fill="#1a3a5c">• Equity</text>
+    <text x="562" y="517" font-size="9.5" fill="#1a3a5c">• Stipulated Benefit-Sharing Framework</text>
+    <text x="562" y="534" font-size="9.5" fill="#1a3a5c">• Researcher &amp; Regulator Empowerment</text>
+    <text x="730" y="556" text-anchor="middle" font-size="8" fill="#5c4a1a" font-style="italic">(Distributive Justice: equity &amp; justice outcomes)</text>
+    <text x="730" y="568" text-anchor="middle" font-size="8" fill="#1a6640" font-style="italic">(Principlism: autonomy &amp; beneficence realised)</text>
+
+    <!-- Awareness → Training (one-way ↓, within GST zone) -->
+    <line x1="99" y1="374" x2="99" y2="422" stroke="#2c2c2c" stroke-width="2.5" marker-end="url(#a-blk)"/>
+
+    <!-- Relational Factors → Stakeholders (one-way ↓) -->
+    <line x1="366" y1="386" x2="366" y2="422" stroke="#b5451b" stroke-width="2.5" marker-end="url(#a-org)"/>
+
+    <!-- Practices → Outcome (one-way →, clean horizontal at same level) -->
+    <line x1="633" y1="374" x2="710" y2="422" stroke="#2c2c2c" stroke-width="2.5" marker-end="url(#a-blk)"/>
+
+    <!-- Training → Stakeholders (one-way →) -->
+    <line x1="188" y1="479" x2="198" y2="479" stroke="#2c2c2c" stroke-width="2.5" marker-end="url(#a-blk)"/>
+
+    <!-- Stakeholders → Outcome (one-way →) -->
+    <line x1="532" y1="488" x2="542" y2="488" stroke="#2c2c2c" stroke-width="2.5" marker-end="url(#a-blk)"/>
+
+
+    <!-- ══════════════════════════════════════════════
+         ROW 5 — COMMUNITY ENGAGEMENT (centre)  y=604
+         ══════════════════════════════════════════════ -->
+
+    <rect x="200" y="604" width="332" height="78" rx="3" fill="#fff8f5" stroke="#b5451b" stroke-width="2"/>
+    <text x="366" y="624" text-anchor="middle" font-size="11" font-weight="700" fill="#b5451b">Community Engagement</text>
+    <rect x="492" y="607" width="30" height="12" rx="2" fill="#b5451b"/>
+    <text x="507" y="617" text-anchor="middle" font-size="7" font-weight="700" fill="#fff">NEW</text>
+    <text x="366" y="641" text-anchor="middle" font-size="9.5" fill="#555">Participant autonomy · Informed consent</text>
+    <text x="366" y="656" text-anchor="middle" font-size="9.5" fill="#555">Ethical · Social · Legal risk mitigation</text>
+    <text x="366" y="673" text-anchor="middle" font-size="8" fill="#888" font-style="italic">(Principlism: autonomy, non-maleficence; risk of re-identification, inequity)</text>
+
+    <!-- Stakeholders → Community Engagement (one-way ↓) -->
+    <line x1="366" y1="552" x2="366" y2="602" stroke="#b5451b" stroke-width="2.5" marker-end="url(#a-org)"/>
+
+
+    <!-- ══════════════════════════════════════════════
+         ROW 6 — POWER DYNAMICS  y=720
+         ══════════════════════════════════════════════ -->
+
+    <rect x="200" y="720" width="332" height="106" rx="3" fill="#fdf3e3" stroke="#5c4a1a" stroke-width="2.5"/>
+    <text x="318" y="741" text-anchor="middle" font-size="12" font-weight="700" fill="#5c4a1a">Power Dynamics</text>
+    <text x="450" y="741" text-anchor="middle" font-size="8" fill="#5c4a1a" font-style="italic">(Distributive Justice)</text>
+    <text x="218" y="760" font-size="9.5" fill="#444">• LMIC vs. High-Income Countries</text>
+    <text x="218" y="776" font-size="9.5" fill="#444">• Research participants vs. Researchers</text>
+    <text x="218" y="792" font-size="9.5" fill="#444">• Institutional imbalances</text>
+    <text x="218" y="808" font-size="9.5" fill="#444">• Data ownership &amp; commercialisation</text>
+    <text x="218" y="824" font-size="9.5" fill="#444">• Risk of re-identification &amp; inequity</text>
+
+    <!-- Community Engagement → Power Dynamics (one-way ↓) -->
+    <line x1="366" y1="682" x2="366" y2="718" stroke="#5c4a1a" stroke-width="2.5" marker-end="url(#a-brn)"/>
+
+
+    <!-- ══════════════════════════════════════════════
+         ROW 7 — GUIDELINES  y=862
+         ══════════════════════════════════════════════ -->
+
+    <rect x="10" y="862" width="900" height="50" rx="3" fill="#fff" stroke="#2c2c2c" stroke-width="2"/>
+    <text x="460" y="883" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1a1a">Institutional, National and International Guidelines, Policies, and Laws</text>
+    <text x="460" y="901" text-anchor="middle" font-size="9" fill="#666" font-style="italic">Govern all stakeholder relationships and data sharing at every level</text>
+
+    <!-- Power Dynamics → Guidelines (one-way ↓) -->
+    <line x1="366" y1="826" x2="366" y2="860" stroke="#2c2c2c" stroke-width="2.5" marker-end="url(#a-blk)"/>
+
+    <!-- Training → Guidelines (one-way ↓, within GST zone) -->
+    <line x1="99" y1="534" x2="99" y2="860" stroke="#1a3a5c" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#a-blu)" opacity="0.4"/>
+
+    <!-- Outcome → Guidelines (one-way ↓, right side) -->
+    <line x1="730" y1="576" x2="730" y2="860" stroke="#5c4a1a" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#a-brn)" opacity="0.4"/>
+
+
+    <!-- ══════════════════════════════════════════════
+         ROW 8 — LEVELS BAR  y=920
+         ══════════════════════════════════════════════ -->
+
+    <rect x="10" y="920" width="900" height="38" rx="3" fill="#e4eaf0" stroke="#1a1a1a" stroke-width="2.5"/>
+    <text x="460" y="936" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1a1a" letter-spacing="0.4">LEVELS: INDIVIDUAL · INSTITUTIONAL · NATIONAL · INTERNATIONAL</text>
+    <text x="460" y="951" text-anchor="middle" font-size="8.5" fill="#555" font-style="italic">e.g. bilateral sharing, inter-institutional, global repositories (EGA, dbGaP)</text>
+
+    <!-- Guidelines → Levels (one-way ↓) -->
+    <line x1="460" y1="912" x2="460" y2="918" stroke="#2c2c2c" stroke-width="2.5" marker-end="url(#a-blk)"/>
+
+  </svg>
+
+  <!-- LEGEND -->
+  <div class="legend">
+    <div class="li">
+      <svg width="22" height="14"><rect width="22" height="14" fill="#1a3a5c"/></svg>
+      <span>General Systems Theory</span>
+    </div>
+    <div class="li">
+      <svg width="22" height="14"><rect width="22" height="14" fill="#1a6640"/></svg>
+      <span>Principlism</span>
+    </div>
+    <div class="li">
+      <svg width="22" height="14"><rect width="22" height="14" fill="#5c4a1a"/></svg>
+      <span>Distributive Justice</span>
+    </div>
+    <div class="li">
+      <svg width="22" height="14"><rect width="22" height="14" fill="#fff8f5" stroke="#b5451b" stroke-width="2"/></svg>
+      <span>Newly added node</span>
+    </div>
+    <div class="li">
+      <svg width="22" height="14"><rect width="22" height="14" fill="#f0f5fa" stroke="#1a3a5c" stroke-width="2"/></svg>
+      <span>Outcome</span>
+    </div>
+    <div class="li">
+      <svg width="22" height="14"><rect width="22" height="14" fill="#fdf3e3" stroke="#5c4a1a" stroke-width="2"/></svg>
+      <span>Distributive Justice node</span>
+    </div>
+    <div class="li">
+      <svg width="22" height="14"><rect width="22" height="14" fill="#fff" stroke="#2c2c2c" stroke-width="2"/></svg>
+      <span>Original node</span>
+    </div>
+    <div class="li" style="margin-left:auto; font-size:9.5px; color:#888; font-style:italic;">
+      Dashed lines = theory "informs" relationships &nbsp;|&nbsp; All arrows are strictly one-directional (DAG)
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
